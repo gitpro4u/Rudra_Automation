@@ -1,5 +1,5 @@
 import { ArrowRight, Check } from "lucide-react";
-import plant from "@/assets/plant.jpg.asset.json";
+import plant from "@/assets/plant.jpg";
 import { Reveal } from "./Reveal";
 
 const CAPS = ["Engineering", "Field service", "System integration", "Automation upgrades", "Instrumentation", "Industrial valves", "Monitoring systems", "IoT solutions", "Data logging"];
@@ -10,7 +10,7 @@ export function About() {
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2 lg:gap-16 lg:px-8">
         <Reveal className="relative">
           <div className="overflow-hidden rounded-lg border border-border shadow-xl">
-            <img src={plant.url} alt="Process plant piping with control valves and pressure transmitters" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+            <img src={plant} alt="Process plant piping with control valves and pressure transmitters" loading="lazy" className="aspect-[4/3] w-full object-cover" />
           </div>
           <div className="absolute -bottom-5 left-5 right-5 rounded-md border border-ink-line bg-ink p-4 font-mono text-xs text-ink-muted shadow-lg sm:left-auto sm:w-72">
             <div className="flex items-center justify-between"><span>SYSTEM STATUS</span><span className="flex items-center gap-1.5 text-success"><span className="blink h-1.5 w-1.5 rounded-full bg-success" />RUNNING</span></div>
