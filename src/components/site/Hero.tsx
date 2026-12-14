@@ -1,5 +1,5 @@
 import { ArrowRight } from "lucide-react";
-import hero from "@/assets/hero.jpg.asset.json";
+import hero from "@/assets/hero.jpg";
 
 const VALUES = [
   ["End-to-End Engineering", "Design → Supply → Installation → Commissioning → Maintenance"],
@@ -10,7 +10,7 @@ const VALUES = [
 export function Hero() {
   return (
     <section id="top" className="relative overflow-hidden bg-ink text-ink-foreground">
-      <img src={hero.url} alt="Industrial control cabinet with PLC modules and wiring" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover opacity-40" />
+      <img src={hero} alt="Industrial control cabinet with PLC modules and wiring" fetchPriority="high" className="absolute inset-0 h-full w-full object-cover opacity-40" />
       <div className="absolute inset-0 bg-linear-to-r from-ink via-ink/90 to-ink/40" />
       <div className="tech-grid grid-drift absolute inset-0 opacity-40" />
       <div className="relative mx-auto max-w-7xl px-5 pb-16 pt-32 sm:pt-40 lg:px-8 lg:pb-24 lg:pt-48">
