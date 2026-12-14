@@ -281,6 +281,7 @@ const [errors, setErrors] = useState<FormErrors>({});
                 src={mapUrl}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
+                sandbox="allow-scripts"
                 className="aspect-[4/3] w-full border-0 sm:aspect-[16/9]"
               />
               <div className="flex items-center justify-between gap-4 border-t border-border px-4 py-3">
