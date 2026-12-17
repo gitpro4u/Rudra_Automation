@@ -172,3 +172,57 @@ body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
   .grid-drift, .flow-line, .blink { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+/* // WhatsApp glow animation for the action button// */
+
+
+
+@keyframes mobileBarEnter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes mobileBarGlow {
+  0%,
+  100% {
+    box-shadow:
+      0 0 18px rgba(37, 140, 255, 0.18),
+      0 0 0 rgba(37, 140, 255, 0);
+  }
+
+  50% {
+    box-shadow:
+      0 0 28px rgba(37, 140, 255, 0.28),
+      0 0 42px rgba(37, 140, 255, 0.08);
+  }
+}
+
+.mobile-bar-enter {
+  animation: mobileBarEnter 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.mobile-bar-whatsapp {
+  animation: mobileBarGlow 3s ease-in-out infinite;
+}
+
+.mobile-bar-item {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.mobile-bar-whatsapp {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-bar-enter,
+  .mobile-bar-whatsapp {
+    animation: none;
+  }
+}

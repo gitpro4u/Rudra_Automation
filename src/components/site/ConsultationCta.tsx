@@ -1,4 +1,5 @@
-import { ArrowRight, MessageCircle, Phone } from "lucide-react";
+import { ArrowRight, Phone } from "lucide-react";
+import whatsappIcon from "../../assets/whatsapp-icon.svg";
 import { Button } from "@/components/ui/button";
 import { PHONE_TEL, WHATSAPP_URL } from "@/lib/site";
 
@@ -39,7 +40,8 @@ export function ConsultationCta() {
             className="h-12 border-ink-line bg-ink-2 text-ink-foreground hover:bg-ink-2/80 hover:text-ink-foreground"
           >
             <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
-              <MessageCircle aria-hidden="true" /> WhatsApp Us
+              <img src={whatsappIcon} alt="" aria-hidden="true" className="h-5 w-5 shrink-0 transition group-hover:brightness-110" />
+              WhatsApp Us
             </a>
           </Button>
         </div>

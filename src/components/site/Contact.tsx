@@ -1,5 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { MapPin, MessageCircle, Phone } from "lucide-react";
+import { MapPin, Phone } from "lucide-react";
+import whatsappIcon from "../../assets/whatsapp-icon.svg";
 import { useServerFn } from "@tanstack/react-start";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -267,9 +268,13 @@ const [errors, setErrors] = useState<FormErrors>({});
                 <Button asChild variant="outline" className="h-11">
                   <a href={PHONE_TEL}><Phone aria-hidden="true" /> Call</a>
                 </Button>
-                <Button asChild variant="outline" className="h-11">
+               <Button asChild variant="outline" className="h-11 group">
                   <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
-                    <MessageCircle aria-hidden="true" /> WhatsApp
+                    <img src={whatsappIcon} alt="" aria-hidden="true" 
+                      className="h-5 w-5 shrink-0 transition 
+                      group-hover:brightness-110"
+                    />
+                    WhatsApp
                   </a>
                 </Button>
               </div>
